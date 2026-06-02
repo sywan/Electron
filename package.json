@@ -1,0 +1,38 @@
+{
+  "name": "local-attendance-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local university attendance app with rotating QR, challenge code, LAN check-in, audit log, and Excel export.",
+  "main": "out/main/main.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "tsc --noEmit && electron-vite build",
+    "test": "vitest run",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.5.0",
+    "cors": "^2.8.5",
+    "electron": "^30.5.1",
+    "electron-vite": "^2.3.0",
+    "exceljs": "^4.4.0",
+    "express": "^4.19.2",
+    "lucide-react": "^0.468.0",
+    "nanoid": "^5.0.7",
+    "qrcode": "^1.5.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^5.4.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.14.15",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.5.4",
+    "vitest": "^2.0.5"
+  }
+}
